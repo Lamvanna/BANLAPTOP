@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaptopStore - Cửa hàng laptop chính hãng</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/address-select.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>LaptopStore</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Trang chủ</a></li>
+                    <li><a href="#">Sản phẩm</a></li>
+                    <li><a href="#">Khuyến mãi</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Tìm kiếm laptop...">
+                    <button id="search-button"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="user-account">
+                    <i class="fas fa-user"></i>
+                    <div class="account-dropdown">
+                        <div id="user-info">
+                            <a href="#" id="login-button">Đăng nhập</a>
+                            <a href="#" id="register-button">Đăng ký</a>
+                        </div>
+                        <div id="logged-in-menu" style="display: none;">
+                            <span id="user-name"></span>
+                            <a href="#" id="view-orders">Đơn hàng của tôi</a>
+                            <a href="#" id="admin-panel" style="display: none;">Quản lý</a>
+                            <a href="#" id="logout-button">Đăng xuất</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Laptop Chính Hãng</h2>
+                    <p>Tìm kiếm laptop phù hợp với nhu cầu của bạn</p>
+                    <a href="#products" class="btn btn-primary">Khám phá ngay</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="products">5
+            <div class="container">
+                <div class="section-header">
+                    <h2>Sản Phẩm Nổi Bật</h2>
+                    <div class="product-controls">
+                        <div class="filters">
+                            <select id="brand-filter">
+                                <option value="">Tất cả thương hiệu</option>
+                            </select>
+                            <select id="price-filter">
+                                <option value="">Tất cả giá</option>
+                                <option value="0-15000000">Dưới 15 triệu</option>
+                                <option value="15000000-20000000">15 - 20 triệu</option>
+                                <option value="20000000-30000000">20 - 30 triệu</option>
+                                <option value="30000000-100000000">Trên 30 triệu</option>
+                            </select>
+                            <select id="ram-filter">
+                                <option value="">Tất cả RAM</option>
+                                <option value="4">4GB</option>
+                                <option value="8">8GB</option>
+                                <option value="16">16GB</option>
+                                <option value="32">32GB</option>
+                            </select>
+                            <select id="storage-filter">
+                                <option value="">Tất cả SSD</option>
+                                <option value="256">256GB</option>
+                                <option value="512">512GB</option>
+                                <option value="1024">1TB</option>
+                                <option value="2048">2TB</option>
+                            </select>
+                        </div>
+                        <div class="sort">
+                            <label for="sort-select">Sắp xếp:</label>
+                            <select id="sort-select">
+                                <option value="default">Mặc định</option>
+                                <option value="price-asc">Giá tăng dần</option>
+                                <option value="price-desc">Giá giảm dần</option>
+                                <option value="name-asc">Tên A-Z</option>
+                                <option value="name-desc">Tên Z-A</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-list" id="product-list">
+                    <!-- Các sản phẩm sẽ được thêm ở đây bằng JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h3>LaptopStore</h3>
+                    <p>Cửa hàng laptop chính hãng với đa dạng sản phẩm, giá cả cạnh tranh và dịch vụ chăm sóc khách hàng tận tâm.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Liên kết nhanh</h3>
+                    <ul>
+                        <li><a href="#">Trang chủ</a></li>
+                        <li><a href="#">Sản phẩm</a></li>
+                        <li><a href="#">Khuyến mãi</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Liên hệ</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Đường ABC, Quận 1, TP. HCM</p>
+                    <p><i class="fas fa-phone"></i> 0123 456 789</p>
+                    <p><i class="fas fa-envelope"></i> contact@laptopstore.com</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Theo dõi chúng tôi</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 LaptopStore. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="product-detail">
+                <!-- Chi tiết sản phẩm sẽ được thêm ở đây bằng JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Giỏ hàng của bạn</h2>
+            <div id="cart-items">
+                <!-- Các mục trong giỏ hàng sẽ được thêm ở đây bằng JavaScript -->
+            </div>
+            <div id="cart-summary">
+                <div id="promo-code-container">
+                    <input type="text" id="promo-code" placeholder="Nhập mã giảm giá">
+                    <button id="apply-promo">Áp dụng</button>
+                </div>
+                <div id="cart-total">
+                    <p>Tổng tiền: <span id="total-amount">0₫</span></p>
+                </div>
+                <button id="checkout-button" class="btn btn-primary">Thanh toán</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Thanh toán</h2>
+            <div class="checkout-container">
+                <div class="checkout-form">
+                    <h3>Thông tin khách hàng</h3>
+                    <form id="checkout-form">
+                        <div class="form-group">
+                            <label for="customer-name">Họ và tên</label>
+                            <input type="text" id="customer-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-phone">Số điện thoại</label>
+                            <input type="tel" id="customer-phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-email">Email</label>
+                            <input type="email" id="customer-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-province">Tỉnh/Thành phố</label>
+                            <select id="customer-province" required>
+                                <option value="">-- Chọn Tỉnh/Thành phố --</option>
+                                <!-- Danh sách tỉnh/thành phố sẽ được thêm bằng JavaScript -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-district">Quận/Huyện</label>
+                            <select id="customer-district" required disabled>
+                                <option value="">-- Chọn Quận/Huyện --</option>
+                                <!-- Danh sách quận/huyện sẽ được thêm bằng JavaScript -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-ward">Phường/Xã</label>
+                            <select id="customer-ward" required disabled>
+                                <option value="">-- Chọn Phường/Xã --</option>
+                                <!-- Danh sách phường/xã sẽ được thêm bằng JavaScript -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-address-detail">Địa chỉ chi tiết</label>
+                            <input type="text" id="customer-address-detail" placeholder="Số nhà, tên đường, tòa nhà, ..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-note">Ghi chú đơn hàng</label>
+                            <textarea id="customer-note" placeholder="Ghi chú về đơn hàng, ví dụ: thời gian hay chỉ dẫn giao hàng chi tiết"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="payment-method">Phương thức thanh toán</label>
+                            <select id="payment-method">
+                                <option value="cod">Thanh toán khi nhận hàng</option>
+                                <option value="bank">Chuyển khoản ngân hàng</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Xác nhận đặt hàng</button>
+                    </form>
+                </div>
+                <div class="order-summary">
+                    <h3>Thông tin đơn hàng</h3>
+                    <div id="order-items">
+                        <!-- Các mục đơn hàng sẽ được thêm ở đây bằng JavaScript -->
+                    </div>
+                    <div id="order-total">
+                        <p>Tạm tính: <span id="subtotal-amount">0₫</span></p>
+                        <p>Giảm giá: <span id="discount-amount">0₫</span></p>
+                        <p>Phí vận chuyển: <span id="shipping-fee">30,000₫</span></p>
+                        <p class="total">Tổng cộng: <span id="final-amount">0₫</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="auth-container">
+                <div class="auth-forms">
+                    <div class="auth-form" id="login-form-container">
+                        <h2>Đăng nhập</h2>
+                        <form id="login-form">
+                            <div class="form-group">
+                                <label for="login-username">Tên đăng nhập hoặc Email</label>
+                                <input type="text" id="login-username" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="login-password">Mật khẩu</label>
+                                <input type="password" id="login-password" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Đăng nhập</button>
+                        </form>
+                        <p class="form-switch">Chưa có tài khoản? <a href="#" id="show-register">Đăng ký ngay</a></p>
+                    </div>
+                    <div class="auth-form" id="register-form-container" style="display: none;">
+                        <h2>Đăng ký</h2>
+                        <form id="register-form">
+                            <div class="form-group">
+                                <label for="register-name">Họ và tên</label>
+                                <input type="text" id="register-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-email">Email</label>
+                                <input type="email" id="register-email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-username">Tên đăng nhập</label>
+                                <input type="text" id="register-username" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-password">Mật khẩu</label>
+                                <input type="password" id="register-password" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-confirm-password">Xác nhận mật khẩu</label>
+                                <input type="password" id="register-confirm-password" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Đăng ký</button>
+                        </form>
+                        <p class="form-switch">Đã có tài khoản? <a href="#" id="show-login">Đăng nhập</a></p>
+                    </div>
+                </div>
+                <div class="auth-info">
+                    <h2>Chào mừng đến với LaptopStore</h2>
+                    <p>Đăng nhập để trải nghiệm dịch vụ tốt nhất từ chúng tôi.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Theo dõi đơn hàng dễ dàng</li>
+                        <li><i class="fas fa-check"></i> Nhận thông báo về khuyến mãi</li>
+                        <li><i class="fas fa-check"></i> Lưu sản phẩm yêu thích</li>
+                        <li><i class="fas fa-check"></i> Thanh toán nhanh chóng</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="orders-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Đơn hàng của tôi</h2>
+            <div id="user-orders">
+                <!-- Danh sách đơn hàng sẽ được thêm ở đây bằng JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <div id="success-modal" class="modal">
+        <div class="modal-content success-content">
+            <span class="close">&times;</span>
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Đặt hàng thành công!</h2>
+            <p id="success-message"></p>
+            <button id="continue-shopping" class="btn btn-primary">Tiếp tục mua sắm</button>
+        </div>
+    </div>
+
+    <!-- Toast notifications -->
+    <div id="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/shared.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/address-data.js"></script>
+    <script src="js/address-handler.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

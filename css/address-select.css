@@ -1,0 +1,76 @@
+/* CSS cho phần chọn địa chỉ */
+.address-select-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+@media (max-width: 768px) {
+    .address-select-group {
+        grid-template-columns: 1fr;
+    }
+}
+
+select:disabled {
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+}
+
+/* Animation cho dropdown khi được kích hoạt */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+select:not(:disabled) {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Styling cho ghi chú */
+#customer-note {
+    min-height: 80px;
+    resize: vertical;
+}
+
+/* Tooltip thông báo */
+.select-tooltip {
+    position: relative;
+    display: inline-block;
+    margin-left: 5px;
+    color: #3498db;
+    cursor: pointer;
+}
+
+.select-tooltip .tooltip-text {
+    visibility: hidden;
+    width: 200px;
+    background-color: #555;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -100px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.select-tooltip:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Hiệu ứng khi chọn */
+select {
+    transition: all 0.3s ease;
+}
+
+select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
